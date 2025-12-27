@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Schedule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Weekly Schedule</h1>
+    <div id="schedule">
+        <table>
+            <thead>
+                <tr>
+                    <th>Time</th>
+                    <th>Monday</th>
+                    <th>Tuesday</th>
+                    <th>Wednesday</th>
+                    <th>Thursday</th>
+                    <th>Friday</th>
+                    <th>Saturday</th>
+                    <th>Sunday</th>
+                </tr>
+            </thead>
+            <tbody id="schedule-body">
+                <!-- Schedule rows will be added here -->
+            </tbody>
+        </table>
+    </div>
+    <div id="add-event">
+        <h2>Add Event</h2>
+        <form id="event-form">
+            <label for="day">Day:</label>
+            <select id="day">
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>
+            </select>
+            <label for="time">Time:</label>
+            <input type="time" id="time" required>
+            <label for="event">Event:</label>
+            <input type="text" id="event" required>
+            <button type="submit">Add Event</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
